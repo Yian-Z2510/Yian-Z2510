@@ -3,6 +3,7 @@
 I'm an MSc Computer Science student at **University College Dublin**, with a background in product management and technology consulting.
 
 I'm focused on **software engineering**, with a particular interest in building well-structured, reliable products that solve real-world problems, from backend systems to full-stack and AI-powered applications.
+🌐 Portfolio: [yianz.me](https://yianz.me)
 
 ---
 
